@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div>
+        <h1>Task Board</h1>
+        <p class="subtitle">Drag tasks between columns, or move them from the card menu.</p>
+      </div>
+      <button class="btn btn-ghost" id="clear-done-btn" type="button">Clear done tasks</button>
+    </header>
+
+    <section class="panel add-panel">
+      <h2>Add a task</h2>
+      <form id="add-form">
+        <div class="form-row">
+          <div class="field grow">
+            <label for="title-input">Task</label>
+            <input id="title-input" type="text" placeholder="e.g. Revise OS chapter 5" maxlength="120">
+          </div>
+          <div class="field">
+            <label for="priority-input">Priority</label>
+            <select id="priority-input">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="due-input">Due date</label>
+            <input id="due-input" type="date">
+          </div>
+        </div>
+        <p class="error" id="form-error" hidden></p>
+        <button class="btn btn-primary" type="submit">Add task</button>
+      </form>
+    </section>
+
+    <div class="filter-row">
+      <label for="filter-select">Show</label>
+      <select id="filter-select">
+        <option value="all" selected>All priorities</option>
+        <option value="high">High only</option>
+        <option value="medium">Medium only</option>
+        <option value="low">Low only</option>
+      </select>
+      <span class="total" id="total-count"></span>
+    </div>
+
+    <main class="board" id="board">
+      <section class="column" data-column="todo">
+        <h2>To do <span class="count" id="count-todo"></span></h2>
+        <ul class="task-list" id="list-todo"></ul>
+      </section>
+
+      <section class="column" data-column="doing">
+        <h2>Doing <span class="count" id="count-doing"></span></h2>
+        <ul class="task-list" id="list-doing"></ul>
+      </section>
+
+      <section class="column" data-column="done">
+        <h2>Done <span class="count" id="count-done"></span></h2>
+        <ul class="task-list" id="list-done"></ul>
+      </section>
+    </main>
+
+    <p class="footer">Tasks are saved in this browser, so the board is still here when you come back.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

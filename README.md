@@ -40,6 +40,7 @@ They are kept separate — Flutter projects are in folders named
 | 21 | 24 Nov 2026 | CSS layout practice page | Flexbox header and card row, grid examples with a switch to flexbox, two-column article with a sidebar, one responsive breakpoint |
 | 23 | 26 Nov 2026 | Focus timer page | Focus, short break and long break timer, task list with a current task, sessions finished today, timer lengths saved in localStorage |
 | 25 | 28 Nov 2026 | Monthly budget tracker | Set a monthly income, add expenses by category, spent and remaining totals, budget-used bar, category breakdown, list with filter and delete, saved in localStorage |
+| 27 | 30 Nov 2026 | Task board | Three-column Kanban board, drag and drop between columns, add tasks with priority and due date, overdue highlighting, priority filter, saved in localStorage |
 
 Each project has its own README with run instructions.
 The full Flutter project (with icons and platform files) is also
