@@ -22,6 +22,7 @@ They are kept separate — Flutter projects are in folders named
 | 22 | 25 Nov 2026 | Flashcards app | Three starter decks, tap to flip a card, mark known or not with a summary, add your own decks and cards, saving with shared_preferences, unit and widget tests |
 | 24 | 27 Nov 2026 | Workout tracker | Log workouts with exercises, sets, reps and weight, this-week summary with total volume, saving with shared_preferences, unit and widget tests |
 | 26 | 29 Nov 2026 | Study planner | Subjects with progress bars, tasks with due dates, overdue and due-this-week counts, filters, saving with shared_preferences, unit and widget tests |
+| 28 | 1 Dec 2026 | Attendance tracker | Marking classes present or absent per subject, percentage bars with a 75% target, classes needed or that can be missed, overall attendance ring, saving with shared_preferences, unit and widget tests |
 
 ## Web (HTML, CSS, JavaScript)
 
