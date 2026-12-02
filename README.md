@@ -42,6 +42,7 @@ They are kept separate — Flutter projects are in folders named
 | 23 | 26 Nov 2026 | Focus timer page | Focus, short break and long break timer, task list with a current task, sessions finished today, timer lengths saved in localStorage |
 | 25 | 28 Nov 2026 | Monthly budget tracker | Set a monthly income, add expenses by category, spent and remaining totals, budget-used bar, category breakdown, list with filter and delete, saved in localStorage |
 | 27 | 30 Nov 2026 | Task board | Three-column Kanban board, drag and drop between columns, add tasks with priority and due date, overdue highlighting, priority filter, saved in localStorage |
+| 29 | 2 Dec 2026 | Typing speed test | Three difficulties and 30, 60 or 120 second tests, live WPM and accuracy, per-character right and wrong highlighting, best speed and last five results in localStorage |
 
 Each project has its own README with run instructions.
 The full Flutter project (with icons and platform files) is also

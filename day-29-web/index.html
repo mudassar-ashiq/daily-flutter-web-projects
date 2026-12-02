@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Typing Speed Test</h1>
+      <p class="subtitle">Type the passage as fast as you can. Your speed and accuracy are measured live.</p>
+    </header>
+
+    <section class="settings" aria-label="Test settings">
+      <div class="setting">
+        <label for="time-select">Time</label>
+        <select id="time-select">
+          <option value="30">30 seconds</option>
+          <option value="60" selected>60 seconds</option>
+          <option value="120">2 minutes</option>
+        </select>
+      </div>
+      <div class="setting">
+        <label for="difficulty-select">Difficulty</label>
+        <select id="difficulty-select">
+          <option value="easy" selected>Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </div>
+      <div class="setting best">
+        <span class="best-label">Best speed</span>
+        <span class="best-value" id="best-wpm">—</span>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Live results">
+      <div class="stat">
+        <span class="stat-value" id="time-left">60</span>
+        <span class="stat-label">seconds left</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="live-wpm">0</span>
+        <span class="stat-label">words per minute</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="live-accuracy">100%</span>
+        <span class="stat-label">accuracy</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="live-progress">0%</span>
+        <span class="stat-label">passage done</span>
+      </div>
+    </section>
+
+    <section class="test-area">
+      <p class="passage" id="passage" aria-label="Passage to type"></p>
+      <label class="input-label" for="typing-input">Type here</label>
+      <textarea id="typing-input" rows="3" placeholder="Click here and start typing. The timer starts with your first keystroke." spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+      <div class="actions">
+        <button type="button" id="restart-btn">Restart test</button>
+        <button type="button" id="new-text-btn" class="secondary">New passage</button>
+      </div>
+    </section>
+
+    <section class="results" id="results" hidden aria-label="Final results">
+      <h2>Your result</h2>
+      <div class="result-grid">
+        <div class="result-item">
+          <span class="result-value" id="final-wpm">0</span>
+          <span class="result-label">words per minute</span>
+        </div>
+        <div class="result-item">
+          <span class="result-value" id="final-accuracy">0%</span>
+          <span class="result-label">accuracy</span>
+        </div>
+        <div class="result-item">
+          <span class="result-value" id="final-correct">0</span>
+          <span class="result-label">correct characters</span>
+        </div>
+        <div class="result-item">
+          <span class="result-value" id="final-wrong">0</span>
+          <span class="result-label">wrong characters</span>
+        </div>
+      </div>
+      <p class="result-note" id="result-note"></p>
+    </section>
+
+    <section class="history">
+      <h2>Recent results</h2>
+      <p class="empty-note" id="history-empty">No tests finished yet. Your last five results will show here.</p>
+      <ul id="history-list"></ul>
+      <button type="button" id="clear-history-btn" class="secondary small" hidden>Clear history</button>
+    </section>
+
+    <footer>
+      <p>Words per minute is calculated as (correct characters / 5) / minutes typed.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
