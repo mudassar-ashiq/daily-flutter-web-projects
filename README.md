@@ -23,6 +23,8 @@ They are kept separate — Flutter projects are in folders named
 | 24 | 27 Nov 2026 | Workout tracker | Log workouts with exercises, sets, reps and weight, this-week summary with total volume, saving with shared_preferences, unit and widget tests |
 | 26 | 29 Nov 2026 | Study planner | Subjects with progress bars, tasks with due dates, overdue and due-this-week counts, filters, saving with shared_preferences, unit and widget tests |
 | 28 | 1 Dec 2026 | Attendance tracker | Marking classes present or absent per subject, percentage bars with a 75% target, classes needed or that can be missed, overall attendance ring, saving with shared_preferences, unit and widget tests |
+| 30 | 3 Dec 2026 | Movie watchlist | Add movies with genre and year, mark watched, 1–5 star ratings, filters by status and genre, search and sort, average rating summary, saving with shared_preferences, unit and widget tests |
+| 32 | 5 Dec 2026 | Sleep tracker | Log nights with bedtime, wake time and a 1–5 rest rating, weekly average against an 8-hour goal, last-7-nights bar chart, edit and delete with undo, saving with shared_preferences, unit and widget tests |
 
 ## Web (HTML, CSS, JavaScript)
 
@@ -43,6 +45,8 @@ They are kept separate — Flutter projects are in folders named
 | 25 | 28 Nov 2026 | Monthly budget tracker | Set a monthly income, add expenses by category, spent and remaining totals, budget-used bar, category breakdown, list with filter and delete, saved in localStorage |
 | 27 | 30 Nov 2026 | Task board | Three-column Kanban board, drag and drop between columns, add tasks with priority and due date, overdue highlighting, priority filter, saved in localStorage |
 | 29 | 2 Dec 2026 | Typing speed test | Three difficulties and 30, 60 or 120 second tests, live WPM and accuracy, per-character right and wrong highlighting, best speed and last five results in localStorage |
+| 31 | 4 Dec 2026 | Reading tracker page | Add books with pages and status, progress bars, filters, search and sort, saved in localStorage |
+| 33 | 6 Dec 2026 | Daily journal page | Write a daily entry with a mood, one entry per day, edit and delete, filter by mood, search and sort, day streak and mood breakdown, saved in localStorage |
 
 Each project has its own README with run instructions.
 The full Flutter project (with icons and platform files) is also

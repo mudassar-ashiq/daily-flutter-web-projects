@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Reading List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>My Reading List</h1>
+      <p class="subtitle">Keep track of the books you are reading, how far you have got, and what to read next.</p>
+    </header>
+
+    <section class="stats" aria-label="Reading summary">
+      <div class="stat">
+        <span class="stat-number" id="statFinished">0</span>
+        <span class="stat-label">Finished</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" id="statReading">0</span>
+        <span class="stat-label">Reading now</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" id="statPages">0</span>
+        <span class="stat-label">Pages read</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" id="statTotal">0</span>
+        <span class="stat-label">Books on the list</span>
+      </div>
+    </section>
+
+    <section class="add-book">
+      <h2>Add a book</h2>
+      <form id="addForm">
+        <div class="field wide">
+          <label for="titleInput">Title</label>
+          <input type="text" id="titleInput" placeholder="Book title" required>
+        </div>
+        <div class="field wide">
+          <label for="authorInput">Author</label>
+          <input type="text" id="authorInput" placeholder="Author name" required>
+        </div>
+        <div class="field">
+          <label for="pagesInput">Total pages</label>
+          <input type="number" id="pagesInput" min="1" placeholder="320" required>
+        </div>
+        <div class="field">
+          <label for="statusInput">Status</label>
+          <select id="statusInput">
+            <option value="to-read">To read</option>
+            <option value="reading">Reading</option>
+            <option value="finished">Finished</option>
+          </select>
+        </div>
+        <button type="submit" class="primary-btn">Add book</button>
+      </form>
+      <p class="form-error" id="formError" hidden></p>
+    </section>
+
+    <section class="controls">
+      <div class="filters" id="filters">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="to-read">To read</button>
+        <button type="button" class="filter-btn" data-filter="reading">Reading</button>
+        <button type="button" class="filter-btn" data-filter="finished">Finished</button>
+      </div>
+      <input type="search" id="searchInput" placeholder="Search by title or author">
+      <select id="sortSelect" aria-label="Sort books">
+        <option value="recent">Recently added</option>
+        <option value="title">Title A to Z</option>
+        <option value="progress">Most progress</option>
+      </select>
+    </section>
+
+    <section class="book-list" id="bookList"></section>
+    <p class="empty" id="emptyMessage" hidden>No books match this view. Try a different filter or search.</p>
+
+    <p class="note">Your list is saved in this browser, so it is still here when you come back.</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

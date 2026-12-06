@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>My Daily Journal</h1>
+      <p class="subtitle">A quiet place to write down the day — how it went, what happened, and how it felt.</p>
+    </header>
+
+    <section class="stats" aria-label="Journal summary">
+      <div class="stat">
+        <span class="stat-number" id="statTotal">0</span>
+        <span class="stat-label">Entries</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" id="statStreak">0</span>
+        <span class="stat-label">Day streak</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" id="statWeek">0</span>
+        <span class="stat-label">This week</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" id="statWords">0</span>
+        <span class="stat-label">Words written</span>
+      </div>
+    </section>
+
+    <section class="mood-summary" aria-label="Mood breakdown">
+      <h2>How the days have felt</h2>
+      <div class="mood-bars" id="moodBars"></div>
+    </section>
+
+    <section class="write">
+      <h2 id="formHeading">Write today's entry</h2>
+      <form id="entryForm">
+        <input type="hidden" id="editId" value="">
+        <div class="field wide">
+          <label for="titleInput">Title</label>
+          <input type="text" id="titleInput" placeholder="A short title for the day" required maxlength="80">
+        </div>
+        <div class="field">
+          <label for="dateInput">Date</label>
+          <input type="date" id="dateInput" required>
+        </div>
+        <div class="field">
+          <label>How was the day?</label>
+          <div class="mood-picker" id="moodPicker">
+            <label><input type="radio" name="mood" value="great"><span>Great</span></label>
+            <label><input type="radio" name="mood" value="good" checked><span>Good</span></label>
+            <label><input type="radio" name="mood" value="okay"><span>Okay</span></label>
+            <label><input type="radio" name="mood" value="low"><span>Low</span></label>
+            <label><input type="radio" name="mood" value="rough"><span>Rough</span></label>
+          </div>
+        </div>
+        <div class="field wide">
+          <label for="textInput">Entry</label>
+          <textarea id="textInput" rows="6" placeholder="Write what happened today, what you thought about, anything you want to remember." required></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="primary-btn" id="saveBtn">Save entry</button>
+          <button type="button" class="plain-btn" id="cancelEditBtn" hidden>Cancel edit</button>
+        </div>
+      </form>
+      <p class="form-error" id="formError" hidden></p>
+    </section>
+
+    <section class="controls">
+      <div class="filters" id="filters">
+        <button type="button" class="filter-btn active" data-filter="all">All moods</button>
+        <button type="button" class="filter-btn" data-filter="great">Great</button>
+        <button type="button" class="filter-btn" data-filter="good">Good</button>
+        <button type="button" class="filter-btn" data-filter="okay">Okay</button>
+        <button type="button" class="filter-btn" data-filter="low">Low</button>
+        <button type="button" class="filter-btn" data-filter="rough">Rough</button>
+      </div>
+      <input type="search" id="searchInput" placeholder="Search entries">
+      <select id="sortSelect" aria-label="Sort entries">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+        <option value="longest">Longest first</option>
+      </select>
+    </section>
+
+    <section class="entry-list" id="entryList"></section>
+    <p class="empty" id="emptyMessage" hidden>No entries match this view. Try a different mood or search.</p>
+
+    <p class="note">Your journal is saved in this browser, so it is still here when you come back.</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
