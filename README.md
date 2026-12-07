@@ -25,6 +25,7 @@ They are kept separate — Flutter projects are in folders named
 | 28 | 1 Dec 2026 | Attendance tracker | Marking classes present or absent per subject, percentage bars with a 75% target, classes needed or that can be missed, overall attendance ring, saving with shared_preferences, unit and widget tests |
 | 30 | 3 Dec 2026 | Movie watchlist | Add movies with genre and year, mark watched, 1–5 star ratings, filters by status and genre, search and sort, average rating summary, saving with shared_preferences, unit and widget tests |
 | 32 | 5 Dec 2026 | Sleep tracker | Log nights with bedtime, wake time and a 1–5 rest rating, weekly average against an 8-hour goal, last-7-nights bar chart, edit and delete with undo, saving with shared_preferences, unit and widget tests |
+| 34 | 7 Dec 2026 | Water tracker | Log drinks with a progress ring against a daily goal, quick-add glass and bottle buttons, custom amounts, streaks, last-7-days bar chart, edit and delete with undo, saving with shared_preferences, unit and widget tests |
 
 ## Web (HTML, CSS, JavaScript)
 
