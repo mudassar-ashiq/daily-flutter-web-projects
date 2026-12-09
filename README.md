@@ -26,6 +26,7 @@ They are kept separate — Flutter projects are in folders named
 | 30 | 3 Dec 2026 | Movie watchlist | Add movies with genre and year, mark watched, 1–5 star ratings, filters by status and genre, search and sort, average rating summary, saving with shared_preferences, unit and widget tests |
 | 32 | 5 Dec 2026 | Sleep tracker | Log nights with bedtime, wake time and a 1–5 rest rating, weekly average against an 8-hour goal, last-7-nights bar chart, edit and delete with undo, saving with shared_preferences, unit and widget tests |
 | 34 | 7 Dec 2026 | Water tracker | Log drinks with a progress ring against a daily goal, quick-add glass and bottle buttons, custom amounts, streaks, last-7-days bar chart, edit and delete with undo, saving with shared_preferences, unit and widget tests |
+| 36 | 9 Dec 2026 | Mood tracker | Log one mood a day with a note and tags, edit and delete with undo, week average, logging streak, most common mood, last-7-days bar chart, saving with shared_preferences, unit and widget tests |
 
 ## Web (HTML, CSS, JavaScript)
 
